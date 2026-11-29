@@ -380,3 +380,8 @@ Stage20 GNSS dashboard (2026-11-29): added a separate2x2 presentation entry whil
 ## Stage22A presentation
 
 Added a separate showcase with Stage20 K75 / Stage22A presentation switching. Authentic288 Stage22A admission records are replayed; missing optimized snapshots are explicitly not synthesized. Initial-frame geometry reproduces the first measurement and frontend data tests pass. Browser validation is NOT_RUN (browser unavailable). See docs/CUMULTI_STAGE22A_PRESENTATION.md.
+
+
+## Bidirectional presentation fidelity audit
+
+Read-only bidirectional presentation re-audit: all288 admitted records, query directions, discovery clocks and pre-query opposite database sizes match hash-verified historical artifacts. The global preview applies only the first-loop transform. Its288-loop translation residual median/p95 is45.898339/85.714856m, versus frozen optimized0.091199/0.287267m. Initial transform direction passes at7.94e-15m. The display is not an optimized-map result; no solver or demo change was made. See outputs/cumulti_v1/22a_presentation/fidelity_audit/FIDELITY_AUDIT.md.

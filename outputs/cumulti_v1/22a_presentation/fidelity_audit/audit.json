@@ -1,0 +1,62 @@
+{
+  "status": "PARTIAL_SCIENTIFIC_PRESENTATION_NOT_OPTIMIZED_MAP",
+  "historical_frontend": "BIDIRECTIONAL_CAUSAL_RETRIEVAL_VERIFIED_FROM_SOURCE_AND_FROZEN_RECEIPTS",
+  "query_counts": {
+    "robot1_to_robot3": 1850,
+    "robot3_to_robot1": 3946
+  },
+  "admitted_loop_directions": {
+    "robot1": 15,
+    "robot3": 273
+  },
+  "all288_admission_record_fields_verified": true,
+  "all5796_arrival_clock_prefixes_verified": true,
+  "pre_query_database_sizes_verified": true,
+  "source_hash_receipts": {
+    "online_verified_loops.csv": {
+      "canonical_LF_sha256": "254f6e05366cac4d944522268700ef66e734368613990bb71391a4d17aa9e8ba",
+      "historical_sha256": "254f6e05366cac4d944522268700ef66e734368613990bb71391a4d17aa9e8ba"
+    },
+    "first_online_bridge.json": {
+      "canonical_LF_sha256": "6f5d9d00fe1b28e33706542e110b1408dcd267c1b989df21ff91aca57385b5b3",
+      "historical_sha256": "6f5d9d00fe1b28e33706542e110b1408dcd267c1b989df21ff91aca57385b5b3"
+    },
+    "online_loop_residuals.csv": {
+      "canonical_LF_sha256": "2f3048771eeb1939dd37e448ff19e7fb05e8ba38e03d4283c6678a7e83beb534",
+      "historical_sha256": "2f3048771eeb1939dd37e448ff19e7fb05e8ba38e03d4283c6678a7e83beb534"
+    },
+    "bidirectional_retrieval_summary.json": {
+      "canonical_LF_sha256": "fd8cb749f400c9186de833e1141a0fe272aebca57ca30c5c9f23a39bb89072c9",
+      "historical_sha256": "fd8cb749f400c9186de833e1141a0fe272aebca57ca30c5c9f23a39bb89072c9"
+    }
+  },
+  "first_alignment_transform_matches_frozen": true,
+  "preview_geometry": "fixed first-loop alignment for the entire playback; no subsequent PGO pose updates",
+  "optimized_snapshot_loading": false,
+  "first_loop_preview_residual_m": 7.944109290391274e-15,
+  "preview_translation_m": {
+    "median": 45.8983389718904,
+    "p95": 85.71485556082403,
+    "max": 90.23439902392614
+  },
+  "frozen_optimized_translation_m": {
+    "median": 0.0911993134305861,
+    "p95": 0.287266573908992,
+    "max": 0.6010809390721323
+  },
+  "preview_rotation_deg": {
+    "median": 46.026839159546114,
+    "p95": 87.66109368399727,
+    "max": 134.2774126352215
+  },
+  "frozen_optimized_rotation_deg": {
+    "median": 0.297009957734541,
+    "p95": 1.235869759668093,
+    "max": 4.098771421395577
+  },
+  "GT_used": false,
+  "scientific_outputs_or_demo_modified": false,
+  "full_candidate_trace_reaudited": false,
+  "candidate_trace_limitation": "Full17379-row trace is unavailable; candidate causality evidence is frozen audit receipts/source plus independently checked retained288 admitted records, not a new exhaustive retrieval run.",
+  "browser_validation": "NOT_RUN_BROWSER_UNAVAILABLE"
+}

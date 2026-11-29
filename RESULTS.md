@@ -543,3 +543,8 @@ Stage20 GNSS presentation validation PASS:1850 Robot1 and3946 Robot3 records, no
 ## Stage22A presentation
 
 Presentation-only addition: Stage22A288 original loop admissions verified against5796 arrival events. Common-frame preview uses the recorded first-loop transform; it is not an optimized-map animation. No scientific metric changed.
+
+
+## Bidirectional presentation fidelity audit
+
+Bidirectional demo scientific fidelity is PARTIAL: real historical query/discovery evidence passes, optimized global-map presentation does not exist in this preview.288-loop physical SE(3) residuals independently distinguish fixed first-alignment geometry from the frozen optimized result. Do not use this preview as optimized-map evidence. Historical numerical results remain unchanged.

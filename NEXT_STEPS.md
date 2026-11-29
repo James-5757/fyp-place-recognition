@@ -357,3 +357,8 @@ Stage20 presentation: use demo/stage20_gnss/ for the new four-map GNSS dashboard
 ## Stage22A presentation
 
 Use /showcase/ to select Stage20 full map replay or Stage22A authentic bidirectional discovery presentation. Recover original Stage22A optimized snapshots before claiming a full optimized-map movie. No solver rerun is started.
+
+
+## Bidirectional presentation fidelity audit
+
+Before showcasing a complete bidirectional optimized global map, recover the authentic optimized trajectory/checkpoint assets or obtain separate authorization to reconstruct the frozen backend. Keep the current mode explicitly limited to discovered events/first-alignment geometry; do not imply that its288 overlay lines have corrected the displayed map.
