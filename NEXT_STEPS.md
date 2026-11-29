@@ -352,3 +352,8 @@ The audit covers 24 within-recording epoch boundaries and two initializations. O
 ## Stage20 GNSS presentation
 
 Stage20 presentation: use demo/stage20_gnss/ for the new four-map GNSS dashboard; preserve demo/stage20_dual_stream/ for the original show. Keep GNSS excluded from frontend/backend decisions. No new scientific experiment is started by this UI change.
+
+
+## Stage22A presentation
+
+Use /showcase/ to select Stage20 full map replay or Stage22A authentic bidirectional discovery presentation. Recover original Stage22A optimized snapshots before claiming a full optimized-map movie. No solver rerun is started.

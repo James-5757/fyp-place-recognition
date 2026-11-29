@@ -375,3 +375,8 @@ The audit covers 24 within-recording epoch boundaries and two initializations. O
 ## Stage20 GNSS presentation
 
 Stage20 GNSS dashboard (2026-11-29): added a separate2x2 presentation entry while reusing frozen Stage20 data/clock. Exact1850/3946 dual-antenna midpoint records pass ID, status and timestamp checks. Independent checks cover5796 arrivals and75 loop boundaries; browser checkpoints, RGB and offline tile fallback pass. Original2129 Stage20 files are hash-preserved. No backend/evaluation rerun. See docs/CUMULTI_STAGE20_GNSS_DASHBOARD.md.
+
+
+## Stage22A presentation
+
+Added a separate showcase with Stage20 K75 / Stage22A presentation switching. Authentic288 Stage22A admission records are replayed; missing optimized snapshots are explicitly not synthesized. Initial-frame geometry reproduces the first measurement and frontend data tests pass. Browser validation is NOT_RUN (browser unavailable). See docs/CUMULTI_STAGE22A_PRESENTATION.md.

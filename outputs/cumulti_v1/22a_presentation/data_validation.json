@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "events": 5796,
+  "admitted_loops": 288,
+  "directions": {
+    "robot1_to_robot3": 15,
+    "robot3_to_robot1": 273
+  },
+  "all_endpoint_arrivals_verified": true,
+  "discovery_clock_exact": true,
+  "first_bridge": [
+    250,
+    235
+  ],
+  "scientific_outputs_modified": false,
+  "optimized_snapshot_replay": "UNAVAILABLE",
+  "global_preview": "recorded first-bridge transform only; no solver executed",
+  "source_sha256": "3b6c81c3feaab72be8d3417b7b9404792eb5ec8ea387a29d098d9a6ef1ea2c97"
+}

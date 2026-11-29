@@ -538,3 +538,8 @@ The audit covers 24 within-recording epoch boundaries and two initializations. O
 ## Stage20 GNSS presentation
 
 Stage20 GNSS presentation validation PASS:1850 Robot1 and3946 Robot3 records, no invalid antenna matches or clock mismatches. All5796 arrival events and75 admitted-loop boundaries verified; graph/map/evaluation metrics unchanged. GNSS is geographic visualization only, not SLAM ground truth. See docs/CUMULTI_STAGE20_GNSS_DASHBOARD.md.
+
+
+## Stage22A presentation
+
+Presentation-only addition: Stage22A288 original loop admissions verified against5796 arrival events. Common-frame preview uses the recorded first-loop transform; it is not an optimized-map animation. No scientific metric changed.

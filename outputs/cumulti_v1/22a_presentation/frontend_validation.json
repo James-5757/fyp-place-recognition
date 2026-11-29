@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "clock_events_checked": 5796,
+  "admitted_loops_checked": 288,
+  "finite_arrived_only_initial_preview_states": [
+    {
+      "event": 200,
+      "K": 1,
+      "r1": 101,
+      "r3": 100
+    },
+    {
+      "event": 201,
+      "K": 1,
+      "r1": 101,
+      "r3": 101
+    },
+    {
+      "event": 208,
+      "K": 2,
+      "r1": 105,
+      "r3": 104
+    },
+    {
+      "event": 233,
+      "K": 5,
+      "r1": 117,
+      "r3": 117
+    },
+    {
+      "event": 273,
+      "K": 10,
+      "r1": 137,
+      "r3": 137
+    },
+    {
+      "event": 4149,
+      "K": 20,
+      "r1": 1850,
+      "r3": 2300
+    },
+    {
+      "event": 4232,
+      "K": 40,
+      "r1": 1850,
+      "r3": 2383
+    },
+    {
+      "event": 4385,
+      "K": 75,
+      "r1": 1850,
+      "r3": 2536
+    },
+    {
+      "event": 4770,
+      "K": 150,
+      "r1": 1850,
+      "r3": 2921
+    },
+    {
+      "event": 5790,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3941
+    },
+    {
+      "event": 3698,
+      "K": 15,
+      "r1": 1850,
+      "r3": 1849
+    },
+    {
+      "event": 5795,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3946
+    },
+    {
+      "event": 5795,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3946
+    },
+    {
+      "event": 5795,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3946
+    }
+  ],
+  "first_bridge_matrix_max_error": 7.105427357601002e-15,
+  "optimized_states_loaded": false,
+  "browser_validation": "NOT_RUN_BROWSER_UNAVAILABLE"
+}

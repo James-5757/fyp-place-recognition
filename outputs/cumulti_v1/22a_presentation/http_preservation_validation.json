@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "http_resources_checked": [
+    "showcase/",
+    "stage22a_presentation/",
+    "stage22a_presentation/replay.json",
+    "stage22a_presentation/controller.js",
+    "stage20_gnss/maps.js",
+    "stage20_gnss/satellite.js",
+    "stage20_gnss/gnss.json"
+  ],
+  "original_stage20_files_preserved": 2129,
+  "browser_validation": "NOT_RUN_BROWSER_UNAVAILABLE",
+  "source_metadata": "Stage22A data/data transform validated; live 3D rendering remains unverified in this chat"
+}
