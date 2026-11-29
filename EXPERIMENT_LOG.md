@@ -370,3 +370,8 @@ Inputs, source/library hashes and full settings are in run_provenance.json; time
 ## Stage24E feasibility (2026-11-13)
 
 The audit covers 24 within-recording epoch boundaries and two initializations. Of 1,301 sequential RGB-D frame pairs, 14 passed geometry and none formed a new bridge under the unchanged multi-frame gate. Full-route camera-only continuity remains NO-GO. Original camera timestamps overlap the Stage12D LiDAR trajectory, but the measured color-optical mounting transform is missing, so hybrid projection remains NO-GO. See docs/CUMULTI_STAGE24E_FEASIBILITY.md for the per-boundary and calibration evidence.
+
+
+## Stage20 GNSS presentation
+
+Stage20 GNSS dashboard (2026-11-29): added a separate2x2 presentation entry while reusing frozen Stage20 data/clock. Exact1850/3946 dual-antenna midpoint records pass ID, status and timestamp checks. Independent checks cover5796 arrivals and75 loop boundaries; browser checkpoints, RGB and offline tile fallback pass. Original2129 Stage20 files are hash-preserved. No backend/evaluation rerun. See docs/CUMULTI_STAGE20_GNSS_DASHBOARD.md.

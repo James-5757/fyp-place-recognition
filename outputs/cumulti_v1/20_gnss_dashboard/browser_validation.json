@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "method": "actual in-app browser UI interactions and read-only DOM audit",
+  "desktop_viewport": [
+    1600,
+    1000
+  ],
+  "panel_heading_font_px": 20,
+  "layout": "2x2; robot1/robot3 top, global/GNSS bottom",
+  "checkpoints": [
+    {
+      "checkpoint": "PRE_FIRST_BRIDGE",
+      "event_index": 266,
+      "actual_K": 0,
+      "robot1_count": 133,
+      "robot3_count": 134,
+      "robot1_kf": 282,
+      "robot3_kf": 367,
+      "global_state": "UNALIGNED"
+    },
+    {
+      "checkpoint": "FIRST_BRIDGE",
+      "event_index": 267,
+      "actual_K": 1,
+      "robot1_count": 134,
+      "robot3_count": 134,
+      "robot1_kf": 283,
+      "robot3_kf": 367,
+      "global_state": "FIRST_BRIDGE.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K2",
+      "event_index": 4097,
+      "actual_K": 2,
+      "robot1_count": 1850,
+      "robot3_count": 2248,
+      "robot1_kf": 1999,
+      "robot3_kf": 2481,
+      "global_state": "DUAL_STREAM_K2.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K5",
+      "event_index": 4166,
+      "actual_K": 5,
+      "robot1_count": 1850,
+      "robot3_count": 2317,
+      "robot1_kf": 1999,
+      "robot3_kf": 2550,
+      "global_state": "DUAL_STREAM_K5.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K10",
+      "event_index": 4262,
+      "actual_K": 11,
+      "robot1_count": 1850,
+      "robot3_count": 2413,
+      "robot1_kf": 1999,
+      "robot3_kf": 2646,
+      "global_state": "DUAL_STREAM_K10.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K20",
+      "event_index": 4549,
+      "actual_K": 20,
+      "robot1_count": 1850,
+      "robot3_count": 2700,
+      "robot1_kf": 1999,
+      "robot3_kf": 2933,
+      "global_state": "DUAL_STREAM_K20.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K40",
+      "event_index": 4974,
+      "actual_K": 41,
+      "robot1_count": 1850,
+      "robot3_count": 3125,
+      "robot1_kf": 1999,
+      "robot3_kf": 3358,
+      "global_state": "DUAL_STREAM_K40.json"
+    },
+    {
+      "checkpoint": "DUAL_STREAM_K75",
+      "event_index": 5792,
+      "actual_K": 75,
+      "robot1_count": 1850,
+      "robot3_count": 3943,
+      "robot1_kf": 1999,
+      "robot3_kf": 4176,
+      "global_state": "DUAL_STREAM_K75.json"
+    },
+    {
+      "checkpoint": "FINAL",
+      "event_index": 5795,
+      "actual_K": 75,
+      "robot1_count": 1850,
+      "robot3_count": 3946,
+      "robot1_kf": 1999,
+      "robot3_kf": 4179,
+      "global_state": "FINAL.json"
+    }
+  ],
+  "play_pause_verified": true,
+  "reset_from_final": {
+    "event_index": 0,
+    "K": 0,
+    "robot1_count": 1,
+    "robot3_count": 0
+  },
+  "both_RGB_images_loaded": true,
+  "page_errors": null,
+  "global_orbit_drag": true,
+  "perspective_and_top_controls": true,
+  "satellite_zoom_and_fit": true,
+  "actual_Esri_tiles_observed": {
+    "ready": 8,
+    "failed": 0
+  },
+  "forced_offline_final": {
+    "query": "tiles=off",
+    "K": 75,
+    "counts": [
+      1850,
+      3946
+    ],
+    "fallback_visible": true,
+    "text": "Satellite unavailable \u00b7 GNSS traces retained"
+  },
+  "viewport_override_reset_after_test": true,
+  "legacy_checkpoint_note": "Multiple loops can be admitted on the same event. Legacy K10 and K40 snapshots actually contain11 and41 loops; actual K and endpoint gating are preserved."
+}

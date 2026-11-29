@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "data_records": {
+    "robot1": 1850,
+    "robot3": 3946
+  },
+  "all_midpoints_independently_verified": true,
+  "negative_inputs_rejected": [
+    "missing",
+    "duplicate",
+    "gnss1_match_status",
+    "gnss2_match_status",
+    "gnss_both_valid",
+    "timestamp_ns",
+    "gnss1_latitude"
+  ],
+  "GNSS_does_not_change_clock_or_admission": true,
+  "original_stage20_files_hash_verified": 2129,
+  "event_validation": {
+    "events_checked": 5796,
+    "loop_boundaries_checked": 75,
+    "final_counts": {
+      "robot1": 1850,
+      "robot3": 3946
+    },
+    "all_arrival_and_rewind_checks": "PASS",
+    "assertion_cohorts": 5871
+  },
+  "reference_commit": "57096023716cbe6258b8dcc736f8c7a24434912a"
+}
