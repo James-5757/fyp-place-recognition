@@ -385,3 +385,7 @@ Added a separate showcase with Stage20 K75 / Stage22A presentation switching. Au
 ## Bidirectional presentation fidelity audit
 
 Read-only bidirectional presentation re-audit: all288 admitted records, query directions, discovery clocks and pre-query opposite database sizes match hash-verified historical artifacts. The global preview applies only the first-loop transform. Its288-loop translation residual median/p95 is45.898339/85.714856m, versus frozen optimized0.091199/0.287267m. Initial transform direction passes at7.94e-15m. The display is not an optimized-map result; no solver or demo change was made. See outputs/cumulti_v1/22a_presentation/fidelity_audit/FIDELITY_AUDIT.md.
+
+## 2026-11-29 — bidirectional optimized replay restoration
+
+Reproduced original frozen Stage22A persistent iSAM2 in isolation: final5796-row trajectory SHA256 exactly matches ae33a242fe4e6dfdeb03c05124512f4d6042b8905b6c3e7428d06d7b41f4cc5b. Exported320 real incremental states and connected them to the separate presentation dashboard. No SC/GICP/GT or parameter changes; historical outputs and Stage20 retained. All states/arrivals pass automated validation; Chrome first-loop/K75/final/play/pause/rewind verified. Large states excluded from Git and included in refreshed showcase upload bundle. See docs/CUMULTI_STAGE22A_PRESENTATION.md and outputs/cumulti_v1/22a_backend_restoration/. Previous initial-only presentation limitation is resolved; dense original PLY recovery and new accuracy claims are not implied.

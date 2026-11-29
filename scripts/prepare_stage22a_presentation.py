@@ -4,7 +4,9 @@ import argparse,csv,hashlib,json
 from pathlib import Path
 
 def main():
- a=argparse.ArgumentParser();a.add_argument('--root',type=Path,required=True);a.add_argument('--source',type=Path,required=True);z=a.parse_args();root=z.root;source=z.source
+ a=argparse.ArgumentParser();a.add_argument('--root',type=Path,required=True);a.add_argument('--source',type=Path,required=True);a.add_argument("--initial-preview",action="store_true",help="Explicit legacy diagnostic export only");z=a.parse_args();root=z.root;source=z.source
+ if not z.initial_preview:raise RuntimeError("Legacy initial-only exporter disabled. Use install_bidirectional_snapshots.py with hash-validated optimized assets.")
+ if (root/"demo/stage22a_presentation/states").exists():raise RuntimeError("Refusing to replace an optimized presentation with the historical initial-only preview")
  r=json.loads((root/'demo/stage20_dual_stream/replay.json').read_text());rows=list(csv.DictReader((source/'online_verified_loops.csv').open()));first=json.loads((source/'first_online_bridge.json').read_text());events=[]
  for row in rows:
   i=int(row['discovery_event']);e=r['schedule'][i];qrobot=row['query_robot'];qid=int(row['query_keyframe_id']);cid=int(row['candidate_keyframe_id'])

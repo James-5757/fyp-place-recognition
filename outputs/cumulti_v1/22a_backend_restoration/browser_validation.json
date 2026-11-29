@@ -1,0 +1,21 @@
+{
+  "status": "PASS_MANUAL_BROWSER_CHECKS",
+  "method": "Native Chrome UI through Computer Use",
+  "url": "http://127.0.0.1:8031/stage22a_presentation/",
+  "verified": [
+    "initial independent maps and RGB",
+    "first bridge R1 KF250 R3 KF235",
+    "K75 saved optimized state",
+    "final288 state R1 KF1999 R3 KF4179",
+    "play advanced K75 to K106",
+    "pause returned Play control",
+    "rewind before first bridge hides global geometry and accepted loops"
+  ],
+  "screenshots": [
+    "first_loop_optimized.png",
+    "k75_optimized.png",
+    "final_optimized.png"
+  ],
+  "full_recording_continuous_playthrough": "NOT_RUN",
+  "every_saved_state_decoder": "PASS_SEPARATE_AUTOMATED_TEST"
+}

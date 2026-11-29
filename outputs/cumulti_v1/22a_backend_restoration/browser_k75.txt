@@ -1,0 +1,142 @@
+Window: "CU-Multi · Bidirectional Loop Discovery - Google Chrome", App: chrome.exe.
+	0 window (窗口) CU-Multi · Bidirectional Loop Discovery - Google Chrome Secondary Actions: Raise
+		1 pane (窗格) (disabled)
+		2 pane (区域) CU-Multi · Bidirectional Loop Discovery - Google Chrome
+			3 pane (区域)
+				4 pane (区域)
+					5 pane (区域)
+						6 button (按钮) 最小化 ID: view_1
+						387 button (按钮) 最大化 ID: view_2
+						8 button (按钮) 关闭 ID: view_4
+					9 pane (区域)
+						10 pane (区域)
+							11 toolbar (工具栏) ID: view_1000
+								12 button (按钮) 返回 ID: view_1001
+								13 button (按钮) (disabled) 前进 ID: view_1002
+								14 button (按钮) 重新加载 ID: view_1003
+								15 group (组)
+									16 button (按钮) 查看网站信息 ID: view_1011
+									17 text field (编辑) (settable, string) 地址和搜索栏 Description: 问问 Google 或输入网址 Value: 127.0.0.1:8031/stage22a_presentation/ ID: view_1012
+									18 pane (区域)
+										537 button (按钮) 翻译
+										466 button (按钮) 为此标签页添加书签
+								21 pane (区域)
+									22 button (按钮) XHS国外版 Cookie 还原工具 想要访问此网站 ID: view_1009
+									23 button (按钮) 扩展程序 ID: view_1006
+								24 pane (区域)
+								25 button (按钮) YUXIANG ID: view_1018
+								26 button (按钮) Chrome ID: view_1007
+						27 pane (区域)
+							28 pane (区域)
+								29 pane (区域)
+								467 document (文档) CU-Multi · Bidirectional Loop Discovery Value: http://127.0.0.1:8031/stage22a_presentation/ ID: RootWebArea
+									468 group (标题)
+										469 text (文本) CU-Multi
+										470 text (文本) /
+										471 text (文本) Collaborative Mapping
+										472 text (文本) BIDIRECTIONAL DISCOVERY · RECORDED REPLAY
+										473 hyperlink (链接) All demos ↗ Value: http://127.0.0.1:8031/showcase/
+									606 text (文本) Bidirectional map fusion · K 75/288
+									607 text (文本) R1 KF1999 · R3 KF2769
+									475 group (主要) ID: worldCanvas
+										476 text (标题) Robot1 Local LiDAR Map
+										608 text (文本) KF1999 · 1,850 keyframes
+										477 text (标题) Robot3 Local LiDAR Map
+										609 text (文本) KF2769 · 2,536 keyframes
+										478 text (标题) Global Merged LiDAR Map
+										610 text (文本) 75 accepted loops · joint estimate 1267s
+										479 image (图像) GNSS satellite reference map ID: satellite
+										480 text (标题) GNSS Satellite Reference Map
+										611 text (文本) R1 1,850 · R3 2,536 · 75 accepted loops
+										482 button (按钮) Zoom out satellite map ID: geoOut
+										483 button (按钮) Zoom in satellite map ID: geoIn
+										484 button (按钮) Fit ID: geoFit
+										487 hyperlink (链接) Tiles © Esri · Maxar · Earthstar Geographics Value: https://www.esri.com/en-us/legal/terms/data-attributions
+										545 image (图像)
+									488 group (导航) ID: viewControls
+										489 button (按钮) 3D
+										490 button (按钮) Top
+										491 button (按钮) Follow R1
+										492 button (按钮) Follow R3
+										493 checkbox (复选框) (settable, string) R1 local ID: local1On
+										494 checkbox (复选框) (settable, string) R3 local ID: local3On
+										495 checkbox (复选框) (settable, string) Global ID: globalOn
+										496 checkbox (复选框) (settable, string) R1 points ID: mapR1
+										497 text (文本) R1 points
+										498 checkbox (复选框) (settable, string) R3 points ID: mapR3
+										499 text (文本) R3 points
+										500 checkbox (复选框) (settable, string) Trajectories ID: mapTraj
+										501 combo box (组合框) (settable, string) Loop visibility Value: All accepted loops ID: loopStyle
+									502 group (图表)
+										503 text (文本) Robot1 · RGB
+										602 image (图形) Recorded Robot1 RGB ID: rgb1
+										612 text (文本) Own-clock RGB 1722895200112170638 · age 86.5 ms · |Δ LiDAR| 86.54 ms
+									505 group (图表)
+										506 text (文本) Robot3 · RGB
+										604 image (图形) Recorded Robot3 RGB ID: rgb3
+										613 text (文本) Own-clock RGB 1722895593608255361 · age 528.5 ms · |Δ LiDAR| 24.69 ms
+									614 text (文本) Loop 75 / 288 · R3 → R1
+									615 text (文本) R1 KF1474 ↔ R3 KF2769 · GICP 0.635
+									509 text (文本) Recorded discovery events · GNSS reference only
+									510 group (详细信息)
+										511 button (开合三角标记) Replay details
+											512 text (文本) Replay details
+									513 group (页脚)
+										514 button (按钮) Play ID: play
+										515 button (按钮) Reset ID: reset
+										516 text (文本) Speed
+										517 combo box (组合框) (settable, string) Speed Value: 1× ID: speed
+										518 slider (滑块) (settable, float) Replay timeline Value: 4385 ID: timeline
+										616 text (文本) 1267.5 / 1972.5s
+										553 button (按钮) Before loop
+										554 button (按钮) First loop
+										555 button (按钮) Joint update
+										556 button (按钮) K2
+										557 button (按钮) K5
+										558 button (按钮) K10
+										559 button (按钮) K20
+										560 button (按钮) K40
+										561 button (按钮) K75
+										562 button (按钮) K150
+										563 button (按钮) K288
+										564 button (按钮) R1 end
+										565 button (按钮) R3 end
+										566 button (按钮) Final
+							364 pane (区域)
+						365 pane (区域)
+							366 pane (区域)
+								367 button (按钮) 标签页搜索
+							368 pane (区域) ID: view_21
+								369 tab (选项卡)
+									370 tab item (选项卡项目) (selectable) 北师香港浸会大学统一门户 （BNBU Portal) ID: view_20
+										371 button (按钮) 关闭
+									372 tab item (选项卡项目) (selectable) Dashboard - 内存用量 - 47.8 MB ID: view_20
+										373 button (按钮) 关闭
+									374 tab item (选项卡项目) (selectable) 论文答辩框架设计 - 内存用量 - 706 MB ID: view_20
+										375 button (按钮) 关闭
+									376 tab item (选项卡项目) (selectable) Netlify Drop ID: view_20
+										377 button (按钮) 关闭
+									378 tab item (选项卡项目) (selectable) 有个问题值得关注 - 内存用量 - 72.0 MB ID: view_20
+										379 button (按钮) 关闭
+									411 tab item (选项卡项目) (selectable) CU-Multi · Bidirectional Loop Discovery - 内存用量 - 88.2 MB ID: view_20
+										412 button (按钮) 关闭
+								380 pane (区域)
+							381 button (按钮) 新标签页
+							382 pane (区域)
+							383 pane (区域)
+								384 button (按钮) 打开 Chrome 中的 Gemini
+								385 pane (区域)
+						386 pane (区域)
+
+Selected text: ```
+127.0.0.1:8031/stage22a_presentation/
+```
+
+Note: Pay special attention to the content selected by the user. If the user asks a question or refers to the content they are looking at on-screen, they might be referring to the selected content (but they might be referring to something else that's visible, too).
+
+Focused element: 17 text field (编辑) (settable, string) 地址和搜索栏 Description: 问问 Google 或输入网址 Value: 127.0.0.1:8031/stage22a_presentation/ ID: view_1012
+
+Selected text: 127.0.0.1:8031/stage22a_presentation/
+
+Document text:
+127.0.0.1:8031/stage22a_presentation/

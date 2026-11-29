@@ -548,3 +548,7 @@ Presentation-only addition: Stage22A288 original loop admissions verified agains
 ## Bidirectional presentation fidelity audit
 
 Bidirectional demo scientific fidelity is PARTIAL: real historical query/discovery evidence passes, optimized global-map presentation does not exist in this preview.288-loop physical SE(3) residuals independently distinguish fixed first-alignment geometry from the frozen optimized result. Do not use this preview as optimized-map evidence. Historical numerical results remain unchanged.
+
+## 2026-11-29 — bidirectional optimized replay restoration
+
+Reproduced original frozen Stage22A persistent iSAM2 in isolation: final5796-row trajectory SHA256 exactly matches ae33a242fe4e6dfdeb03c05124512f4d6042b8905b6c3e7428d06d7b41f4cc5b. Exported320 real incremental states and connected them to the separate presentation dashboard. No SC/GICP/GT or parameter changes; historical outputs and Stage20 retained. All states/arrivals pass automated validation; Chrome first-loop/K75/final/play/pause/rewind verified. Large states excluded from Git and included in refreshed showcase upload bundle. See docs/CUMULTI_STAGE22A_PRESENTATION.md and outputs/cumulti_v1/22a_backend_restoration/. Previous initial-only presentation limitation is resolved; dense original PLY recovery and new accuracy claims are not implied.

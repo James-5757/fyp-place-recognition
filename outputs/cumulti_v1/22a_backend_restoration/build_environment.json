@@ -1,0 +1,11 @@
+{
+  "python": "3.10.20",
+  "gtsam": "4.2",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "environment": "/home/cas/.venvs/fyp_gtsam",
+  "compiler": "GCC14.3.0",
+  "fyp_slam_modified": false
+}

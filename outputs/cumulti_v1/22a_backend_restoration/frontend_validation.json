@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "clock_events_checked": 5796,
+  "admitted_loops_checked": 288,
+  "optimized_states_decoded": 320,
+  "trajectory_sha256": "ae33a242fe4e6dfdeb03c05124512f4d6042b8905b6c3e7428d06d7b41f4cc5b",
+  "final_poses_match_original": true,
+  "finite_and_unit_poses": true,
+  "no_future_state_or_endpoint": true,
+  "rewind_selection_and_cache": true,
+  "largest_header_bytes": 369,
+  "largest_binary_bytes": 745272,
+  "rendered_browser_validation": "PENDING",
+  "checkpoints": [
+    {
+      "event": 200,
+      "K": 1,
+      "r1": 101,
+      "r3": 100
+    },
+    {
+      "event": 201,
+      "K": 1,
+      "r1": 101,
+      "r3": 101
+    },
+    {
+      "event": 208,
+      "K": 2,
+      "r1": 105,
+      "r3": 104
+    },
+    {
+      "event": 233,
+      "K": 5,
+      "r1": 117,
+      "r3": 117
+    },
+    {
+      "event": 273,
+      "K": 10,
+      "r1": 137,
+      "r3": 137
+    },
+    {
+      "event": 3698,
+      "K": 15,
+      "r1": 1850,
+      "r3": 1849
+    },
+    {
+      "event": 4149,
+      "K": 20,
+      "r1": 1850,
+      "r3": 2300
+    },
+    {
+      "event": 4232,
+      "K": 40,
+      "r1": 1850,
+      "r3": 2383
+    },
+    {
+      "event": 4385,
+      "K": 75,
+      "r1": 1850,
+      "r3": 2536
+    },
+    {
+      "event": 4770,
+      "K": 150,
+      "r1": 1850,
+      "r3": 2921
+    },
+    {
+      "event": 5790,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3941
+    },
+    {
+      "event": 5795,
+      "K": 288,
+      "r1": 1850,
+      "r3": 3946
+    }
+  ]
+}
