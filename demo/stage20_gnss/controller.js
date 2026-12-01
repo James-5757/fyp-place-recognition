@@ -1,6 +1,6 @@
 import {DashboardMaps as DualMaps} from './maps.js';
 import {SatelliteMap} from './satellite.js';
-import {RGBReplay} from './rgb_replay.js';
+import {RGBReplay} from './rgb_replay.js?v=20261201-retry';
 const $=id=>document.getElementById(id),json=async p=>{const r=await fetch(new URL('../stage20_dual_stream/'+p,import.meta.url));if(!r.ok)throw Error(`${p}: HTTP ${r.status}`);return r.json();};
 const perf={webgl_resizes:0,geometry_builds:0,map_state_swaps:0,gpu_render_frames:0,frame_ms:[],state_load_ms:[],startup_ms:0};
 let replay,view,rgb,geo,event=0,state,playing=false,busy=false,generation=0,lastFrame=0,replayNs=0n,lastLabel='',lastAudit=0;
