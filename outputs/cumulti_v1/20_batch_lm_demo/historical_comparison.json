@@ -1,0 +1,7 @@
+{
+  "historical_objective_checks": 11,
+  "maximum_relative_historical_objective_difference": 1.5432100042289676e-14,
+  "final_trajectory_position_check_nodes": 5796,
+  "max_historical_batch_position_difference_m": 4.9201654774642395e-09,
+  "GT_used": false
+}

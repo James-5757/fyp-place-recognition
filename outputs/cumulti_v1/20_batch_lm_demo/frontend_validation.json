@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "decoded_batch_states": 105,
+  "clock_events": 5796,
+  "loops": 75,
+  "all_finite": true,
+  "unit_quaternions": true,
+  "no_future_states": true,
+  "original_clock_and_loop_ids_unchanged": true,
+  "actual_frontend_loader_exercised": true,
+  "browser_visual_validation": "NOT_RUN"
+}

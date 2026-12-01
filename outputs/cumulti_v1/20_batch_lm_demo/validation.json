@@ -1,0 +1,1 @@
+{"status":"PASS","backend":"BATCH_LM","checkpoints":105,"final_nodes":5796,"final_factors":5870,"loops":75,"all_finite":true,"no_future_endpoints":true,"GT_used":false,"total_runtime_s":56.973337199538946,"final_objective":23.840383645478493,"iteration_cap_states":0}

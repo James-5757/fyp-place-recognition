@@ -397,3 +397,7 @@ The shared showcase RGB loader retained earlier frames during decode but cleared
 ## 2026-12-01 — recoverable map-state transport failures
 
 8031 had no listener during diagnosis; all108 saved Stage20 states existed. Restarted local server and fetched/parsed all108 states over HTTP. Added bounded3-attempt/20s JSON transport retries, fail-fast permanent404 handling, stale-seek rejection guards and clearing of old error banners after successful recovery. Last displayed state is preserved on failure; scientific states/clock inputs unchanged. Unit retry/error tests and browser K20/finalK75 loads pass. Keep a user-owned local HTTP server terminal open for presentation; a frontend retry cannot revive a stopped server.
+
+## 2026-12-01 — independent frozen75 Batch LM presentation
+
+Created demo/stage20_batch_lm/ with105 real Batch LM prefix states on unchanged Stage20 dual-stream arrival clock,75frozen loops and frozen default LM/noise settings. Final5796nodes/5870factors; no iteration caps. Eleven historical objectives match within1.54e-14 relative; final historical Batch positions agree within4.92e-9m. Original iSAM2 and bidirectional demos preserved. Automated105-state/all5796-arrival validation and actual Chrome final-map observation recorded; no full playback/accuracy claim. Separate Netlify bundle prepared, not published. See docs/CUMULTI_BATCH_LM_PRESENTATION.md.
