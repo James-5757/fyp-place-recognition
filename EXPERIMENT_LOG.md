@@ -393,3 +393,7 @@ Reproduced original frozen Stage22A persistent iSAM2 in isolation: final5796-row
 ## 2026-12-01 — RGB failure-path retention fix
 
 The shared showcase RGB loader retained earlier frames during decode but cleared them on failure/queue supersession, and suppressed retries of the same failed file. Preserve only an already displayed earlier authentic observation with an explicit held timestamp/error label; retry after the existing5s backoff; treat queue supersession as scheduling. Clear future frames on rewind and preserve genuine missing-frame states. Both75-loop and288-loop pages import the shared fix. Deterministic failure/retry/rewind/cancellation tests pass for both robots; native browser playback confirmed both RGB images visible after118 decodes,2 transient decode errors,48 swaps, bounded2 active/24 cached. No dataset/pose/graph/metric changes; Netlify bundles refreshed separately, online redeployment pending.
+
+## 2026-12-01 — recoverable map-state transport failures
+
+8031 had no listener during diagnosis; all108 saved Stage20 states existed. Restarted local server and fetched/parsed all108 states over HTTP. Added bounded3-attempt/20s JSON transport retries, fail-fast permanent404 handling, stale-seek rejection guards and clearing of old error banners after successful recovery. Last displayed state is preserved on failure; scientific states/clock inputs unchanged. Unit retry/error tests and browser K20/finalK75 loads pass. Keep a user-owned local HTTP server terminal open for presentation; a frontend retry cannot revive a stopped server.

@@ -1,7 +1,8 @@
 import {DashboardMaps as DualMaps} from './maps.js';
 import {SatelliteMap} from './satellite.js';
 import {RGBReplay} from './rgb_replay.js?v=20261201-retry';
-const $=id=>document.getElementById(id),json=async p=>{const r=await fetch(new URL('../stage20_dual_stream/'+p,import.meta.url));if(!r.ok)throw Error(`${p}: HTTP ${r.status}`);return r.json();};
+import {fetchJSON} from './fetch_json.js';
+const $=id=>document.getElementById(id),json=p=>fetchJSON(new URL('../stage20_dual_stream/'+p,import.meta.url));
 const perf={webgl_resizes:0,geometry_builds:0,map_state_swaps:0,gpu_render_frames:0,frame_ms:[],state_load_ms:[],startup_ms:0};
 let replay,view,rgb,geo,event=0,state,playing=false,busy=false,generation=0,lastFrame=0,replayNs=0n,lastLabel='',lastAudit=0;
 const cache=new Map();
@@ -17,8 +18,8 @@ async function seek(i,label=''){
  try{const e=replay.schedule[i],s=selectedState(i);let data;
   if(!e[8])data={name:'UNALIGNED',file:'UNALIGNED',K:0,kf:e[4],trajectory:{robot1:[],robot3:[]},maps:{robot1:[],robot3:[]}};
   else data=await loadState(s);
-  if(token!==generation)return;event=i;state=data;lastLabel=label;replayNs=BigInt(e[1]);view.update(data,e);rgb.updateDual(e);geo.update(e,$('loopStyle').value);labels(e,s,label);
- }catch(e){error(e);}finally{if(token===generation){busy=false;audit();}}
+  if(token!==generation)return;event=i;state=data;lastLabel=label;replayNs=BigInt(e[1]);view.update(data,e);rgb.updateDual(e);geo.update(e,$('loopStyle').value);labels(e,s,label);$('error').hidden=true;$('error').textContent='';
+ }catch(e){if(token===generation){replayNs=BigInt(replay.schedule[event][1]);error(e);}}finally{if(token===generation){busy=false;audit();}}
 }
 function labels(e,s,label){
  const names={PRE_FIRST_BRIDGE:'Before first loop',FIRST_BRIDGE:'First common place',FIRST_POST_BRIDGE_UPDATE:'First joint update',DUAL_STREAM_K2:'K2',DUAL_STREAM_K5:'K5',DUAL_STREAM_K10:'K10',DUAL_STREAM_K20:'K20',DUAL_STREAM_K40:'K40',DUAL_STREAM_K75:'K75',ROBOT1_FINISHED:'Robot1 complete',ROBOT3_FINISHED:'Robot3 complete',FINAL:'Final map',RESET:'Start',START:'Start',SEEK:''};
@@ -40,7 +41,7 @@ function frame(now){requestAnimationFrame(frame);try{const dt=lastFrame?Math.min
 async function init(){const start=performance.now();[replay]=await Promise.all([json('replay.json')]);const [local,bounds,manifest]=await Promise.all([json('local_maps.json'),json('bounds.json'),json('rgb_manifest.json')]);
  replay.states.sort((a,b)=>a.event_index-b.event_index);replay.endNormalized={};manifest.endpoints={};for(const r of ['robot1','robot3']){const e=replay.schedule.filter(e=>e[2]===r).at(-1);replay.endNormalized[r]=e[1];manifest.endpoints[r]=(BigInt(replay.origins[r])+BigInt(e[1])).toString();}
  for(const robot of ['robot1','robot3'])for(const row of manifest.frames[robot])row.file=new URL('../stage20_dual_stream/'+row.file,import.meta.url).href;
- const gr=await fetch('./gnss.json');if(!gr.ok)throw Error('GNSS sidecar unavailable');const gd=await gr.json();geo=new SatelliteMap($('satellite'),gd,replay);
+ const gd=await fetchJSON(new URL('./gnss.json',import.meta.url));geo=new SatelliteMap($('satellite'),gd,replay);
  bounds['FINAL_STREAM_END.json']=bounds['FINAL.json'];view=new DualMaps($('worldCanvas'),bounds,perf,local);view.setEvents(replay.events);rgb=new DualRGB(manifest);
  $('play').onclick=()=>{if(playing)pause();else{if(event===5795)seek(0);playing=true;$('play').textContent='Pause';lastFrame=performance.now();}};
  $('reset').onclick=()=>{pause();seek(0,'RESET');};$('timeline').max=5795;$('timeline').oninput=()=>{pause();seek(Number($('timeline').value),'SEEK');};
