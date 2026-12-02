@@ -1,5 +1,5 @@
 import {DashboardMaps as DualMaps} from './maps.js';
-import {SatelliteMap} from './satellite.js';
+import {SatelliteMap} from './satellite.js?v=20261202-local';
 import {RGBReplay} from './rgb_replay.js?v=20261201-retry';
 import {fetchJSON} from './fetch_json.js';
 const $=id=>document.getElementById(id),json=p=>fetchJSON(new URL('../stage20_dual_stream/'+p,import.meta.url));

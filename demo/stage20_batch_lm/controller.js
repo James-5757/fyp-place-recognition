@@ -1,5 +1,5 @@
 import {DashboardMaps as DualMaps} from '../stage20_gnss/maps.js';
-import {SatelliteMap} from '../stage20_gnss/satellite.js';
+import {SatelliteMap} from '../stage20_gnss/satellite.js?v=20261202-local';
 import {RGBReplay} from '../stage20_gnss/rgb_replay.js?v=20261201-retry';
 import {fetchJSON} from '../stage20_gnss/fetch_json.js';
 const $=id=>document.getElementById(id),json=p=>fetchJSON(new URL(['local_maps.json','rgb_manifest.json'].includes(p)?'../stage20_dual_stream/'+p:p,import.meta.url));

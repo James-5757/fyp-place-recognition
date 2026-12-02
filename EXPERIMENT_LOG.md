@@ -401,3 +401,7 @@ The shared showcase RGB loader retained earlier frames during decode but cleared
 ## 2026-12-01 — independent frozen75 Batch LM presentation
 
 Created demo/stage20_batch_lm/ with105 real Batch LM prefix states on unchanged Stage20 dual-stream arrival clock,75frozen loops and frozen default LM/noise settings. Final5796nodes/5870factors; no iteration caps. Eleven historical objectives match within1.54e-14 relative; final historical Batch positions agree within4.92e-9m. Original iSAM2 and bidirectional demos preserved. Automated105-state/all5796-arrival validation and actual Chrome final-map observation recorded; no full playback/accuracy claim. Separate Netlify bundle prepared, not published. See docs/CUMULTI_BATCH_LM_PRESENTATION.md.
+
+## 2026-12-02 — local GNSS basemap
+
+Bundled verified USGS National Map imagery with exact EPSG3857 bbox after Esri403 failures. Shared renderer prioritizes the local file, updates attribution, and preserves GNSS/progressive loop/PGO data. Browser FINAL75 confirms USGS_LOCAL,0failures. See docs/CUMULTI_LOCAL_GNSS_IMAGERY.md.
